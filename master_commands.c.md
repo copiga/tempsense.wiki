@@ -24,9 +24,9 @@ Currently empty.
 
 ##statusAll(void)#
 Prints status of:
-*LED Colour
-*LED On/Off
-*Probe Count
-*Reftemp
-*Lower Temperature Threshold
-*Upper Temperature Threshold
+* LED Colour
+* LED On/Off
+* Probe Count
+* Reftemp
+* Lower Temperature Threshold
+* Upper Temperature Threshold
