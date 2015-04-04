@@ -4,9 +4,9 @@ Contains the functions that allow commands to be sent from the command line acce
 ##sendCommand(int argc, char **argv)#
 
 ##setCommand(int argc, char **argv)#
-
+Callback for command processor. Calls the appropriate set function.
 ##getCommand(int argc, char **argv)#
-
+Callback for command processor. Calls the appropriate get function.
 ##statusCommand(int argc, char **argv)#
 Calls statusAll() function.
 
