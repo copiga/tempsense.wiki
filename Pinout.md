@@ -1,16 +1,18 @@
 # temperature sensor
 be sure to compile with the correct sensor defined.
 
-current sensors include
-* LM35
-* LMT86 (WIP)
+> current sensors include
+> * LM35
+> * LMT86 (WIP)
+   
+* VCC = vbus
+* GND = gnd
+* out = PD0
 
-    VCC = vbus
-    GND = gnd
-    out = PD0
 # "heater"
-    GND = gnd
-    sig = PB2
+* GND = gnd
+* sig = PB2
+
 # network
 ##adapter A
 TBA
