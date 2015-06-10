@@ -1,5 +1,10 @@
 # temperature sensor
 be sure to compile with the correct sensor defined.
+
+current sensors include
+* LM35
+* LMT86 (WIP)
+
     VCC = vbus
     GND = gnd
     out = PD0
