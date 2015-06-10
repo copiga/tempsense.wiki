@@ -1,4 +1,5 @@
-# LM35
+# temperature sensor
+be sure to compile with the correct sensor defined.
     VCC = vbus
     GND = gnd
     out = PD0
